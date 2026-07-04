@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* NOTE: Inter is loaded from Google Fonts here for development.
+   Before production/offline build, we need to self-host the font files
+   locally (bundled in /public/fonts) so KISU works with zero network
+   calls, per the "100% Offline" requirement. Flagging this — do not
+   ship this Google Fonts link to production without replacing it. */
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #root {
+  height: 100%;
+  background-color: #000000;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hide scrollbars for a cleaner mobile feel, while keeping scroll functional */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
